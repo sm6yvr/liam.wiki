@@ -49,7 +49,7 @@ Here is a list with the parts.
 ## Optional
 |Part|Amount|Cost|Total|Link|
 |---|---|---|---|---|
+|Bluetooth Interface|1|35|35|http://www.ebay.com/itm/HC-05-Bluetooth-RF-Transceiver-Communication-Wireless-Serial-Module-for-Arduino/182146222012?_trksid=p2047675.c100011.m1850&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38618%26meid%3Db6512bf9468945679315ede2cef9e20a%26pid%3D100011%26rk%3D4%26rkt%3D15%26sd%3D271718337003|
+|9DOF 9150 Accelerometer och Gyro|1|70|70|http://www.ebay.com/itm/MPU-9150-9DOF-e-compass-accelerometer-gyroscope-module-replace-MPU-6050-/272096878638?hash=item3f5a3ce02e:g:gY0AAOxyFjNSMucX|
+|Brushed DC Cutter instead of NIDEC|1|290|290|http://www.aliexpress.com/item/toy-parts-dc-motor-with-carbon-brush-12VDC-4700RPM-with-CE-free-shipping/293838359.html|
 
-Bluetooth Interface	1	35	35	http://www.ebay.com/itm/HC-05-Bluetooth-RF-Transceiver-Communication-Wireless-Serial-Module-for-Arduino/182146222012?_trksid=p2047675.c100011.m1850&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38618%26meid%3Db6512bf9468945679315ede2cef9e20a%26pid%3D100011%26rk%3D4%26rkt%3D15%26sd%3D271718337003
-9DOF 9150 Accelerometer och Gyro	1	70	70	http://www.ebay.com/itm/MPU-9150-9DOF-e-compass-accelerometer-gyroscope-module-replace-MPU-6050-/272096878638?hash=item3f5a3ce02e:g:gY0AAOxyFjNSMucX
-Brushed DC Cutter instead of NIDEC	1	290	290	http://www.aliexpress.com/item/toy-parts-dc-motor-with-carbon-brush-12VDC-4700RPM-with-CE-free-shipping/293838359.html
