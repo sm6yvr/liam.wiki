@@ -1,6 +1,8 @@
 # Bill Of Materials
 Many of the articles you need are available online though Ebay. To purchase things on Ebay you need a PayPal account so go and get one right now before you start.
 
+Morgan sells quite a few of these articles on his website http://www.microcutter.se including ready made recievers
+
 Here is a list with the parts.
 
 ## Robot
