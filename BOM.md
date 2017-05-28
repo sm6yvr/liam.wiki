@@ -19,7 +19,7 @@ Here is a list with the parts.
 |Rear Wheels|1|79|79|http://www.xn--ob-eka.se/skonhet-halsa/halsa/traning-motion/traningshjul-proshape-3003059|
 |Arduino Uno|2|35|70|http://www.ebay.com/itm/NEW-ATmega328P-CH340G-UNO-R3-Board-USB-Cable-Compatible-with-Arduino/251950623468?_trksid=p2047675.c100011.m1850&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38618%26meid%3Dba4ff57b5f94489d983fb1e57bcd6375%26pid%3D100011%26rk%3D3%26rkt%3D5%26sd%3D301138378180|
 |Main Body (from a 3800ml food container)|1|49|49|http://www.biltema.se/sv/Hem/Kok/Forvaring/Forvaringsburk-2000019588/|
-|Cutter disk and finger protection, 750ml||1|29|29|http://www.biltema.se/sv/Hem/Kok/Forvaring/Matbehallare-2000019315/?artId=85383|
+|Cutter disk and finger protection, 750ml|1|29|29|http://www.biltema.se/sv/Hem/Kok/Forvaring/Matbehallare-2000019315/?artId=85383|
 |Connection wires|1|69|69|http://www.kjell.com/sortiment/el/verktyg/matinstrument/matsladdar-prober/kopplingstrad/kopplingstrad-10-farger-flertradig-p39525|
 |CutterBlade|1|89|89|http://gräsklipparknivar.se|
 |BreakSwitch on/off|1|24.9|24.9|http://www.biltema.se/sv/Bil---MC/Bil-tillbehor/Bil-el/Strombrytare/|
