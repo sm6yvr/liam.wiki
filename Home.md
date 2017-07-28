@@ -1,6 +1,6 @@
 Welcome to the liam wiki!
 
-Through the menu to the right you can build your own robot lawn mower.
+Using the menu to the right you can build your own robot lawn mower.
 Start with the BOM to order the parts and get creative.
 
 Do not be afraid to experiment and make your own variant. The main objective here is to learn and have fun.
