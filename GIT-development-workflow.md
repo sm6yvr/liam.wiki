@@ -3,7 +3,7 @@ This page will describe how we are working with development of new features, rel
 
 # Branches
 ## master
-No development are made in master, we will merge the dev branch into master when it's time to do a new release. 
+No development work are made in master, we will merge the develop branch into master when it's time to do a new release. 
 
 ## release-X.Y
 This branch is based on a main release tag in master (like 5.3) when we need to fix bugs for a specific release. New bug fixing releases will be tagged in this branch with X.Y.Z. We will not merge a bugfix release back into master. (TBD - How should we get bugfixes back into dev?)
