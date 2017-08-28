@@ -1,4 +1,4 @@
-Description#  
+#Description
 This page will describe how we are working with development of new features, releases, bug fixing and also some git tips and trix. 
 
 # Branches
