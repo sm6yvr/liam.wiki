@@ -16,12 +16,32 @@ When we are developing new features that should be done in a feature branch base
 
 ### Usage: 
 
-#### Create a new featurebranch
+#### Create a new feature branch
+
     $ git checkout develop
     $ git pull --rebase
     $ git status # branch should be clean
     $ git checkout -b feature/new-cool-feature
 
- 
+#### Fetch new changes from develop into your LOCAL feature branch 
+If you don't have pushed your feature branch to origin it is safe to rebase the feature branch from develop 
+
+    $ git checkout feature/new-cool-feature
+    $ git rebase develop
+
+#### Fetch new changes from develop into your PUCLIC feature branch 
+
+    $ git checkout feature/new-cool-feature
+    $ git merge master
+    $ git push origin feature/new-cool-feature
+
+#### Merge feature branch into dev
+Your new feature are finished in and commited into your feature branch
+Before you merge your feature fetch new changes from develop in the steps above!
+
+    $ git checkout develop
+    $ git merge --squash feature/new-cool-feature
+    $ git add .
+    $ git commit -m "Merged new-cool-feature"
 
 
