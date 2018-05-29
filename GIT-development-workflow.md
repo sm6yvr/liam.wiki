@@ -44,4 +44,6 @@ Before you merge your feature fetch new changes from develop in the steps above!
     $ git add .
     $ git commit -m "Merged new-cool-feature"
 
+#### Delete your local feature branch
+    $ git branch -D feature/new-cool-feature
 
