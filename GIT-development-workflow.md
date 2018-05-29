@@ -12,5 +12,16 @@ This branch is based on a main release tag in master (like 5.3) when we need to 
 This is our main development branch where we receive pull-requests and are doing small improvements to the code base. When a feature branch is finished they will be merged into develop. When the development work are ready to be released the dev branch are merged into master.
 
 ## feature/new_feature
-When we are developing new features that should be done in a feature branch when the feature are ready the branch will be merged into dev. 
+When we are developing new features that should be done in a feature branch based on develop. When the feature are ready the branch will be merged into dev.
+
+### Usage: 
+
+#### Create a new featurebranch
+    $ git checkout develop
+    $ git pull --rebase
+    $ git status # branch should be clean
+    $ git checkout -b feature/new-cool-feature
+
+ 
+
 
