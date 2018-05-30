@@ -66,3 +66,4 @@ Your new feature are finished and commited into your feature branch
     $ git merge --squash feature/new-cool-feature
     $ git add .
     $ git commit -m "Merged new-cool-feature"
+    $ git log --graph --all --decorate
