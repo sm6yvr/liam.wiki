@@ -63,7 +63,19 @@ Your new feature are finished and commited into your feature branch
 Your new feature are finished and commited into your feature branch
 
     $ git checkout develop
+
     $ git merge --squash feature/new-cool-feature
     $ git add .
     $ git commit -m "Merged new-cool-feature"
     $ git log --graph --all --decorate
+
+
+### Merge develop into master (when doing a release)
+
+    $ git checkout develop
+    $ git merge master
+    (resolve any merge conflicts if there are any)
+    $ git push origin develop
+    $ git checkout master
+    $ git merge --no-ff develop (there won't be any conflicts now)
+    $ git push origin master
